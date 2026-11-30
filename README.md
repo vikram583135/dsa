@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-68+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-69+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-29-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-37-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-38-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 68 / 68 Problems Ready
+Progress: [████████████████████████████████████████] 69 / 69 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `18/18`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `12/12`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `16/16`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `17/17`
 
 ---
 
@@ -117,6 +117,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Non-adjacent element maximization | **1D State Transition DP** | $\mathcal{O}(N)$ | [`houseRobber.java`](./houseRobber.java) |
 | Fewest coins / unbounded knapsack | **Bottom-Up 1D DP** | $\mathcal{O}(N \cdot \text{amount})$ | [`coinChange.java`](./coinChange.java) |
 | Longest strictly increasing subsequence | **Patience Sorting + Binary Search** | $\mathcal{O}(N \log N)$ | [`lengthOfLIS.java`](./lengthOfLIS.java) |
+| String segmentation using dictionary words | **1D DP + HashSet Lookup** | $\mathcal{O}(N \cdot L^2)$ | [`wordBreak.java`](./wordBreak.java) |
 | Array jumping / reachability | **Greedy Max Reach** | $\mathcal{O}(N)$ | [`jumpGame.java`](./jumpGame.java) |
 | Minimum jumps to reach end of array | **Greedy BFS Window Jump** | $\mathcal{O}(N)$ | [`jumpGame2.java`](./jumpGame2.java) |
 | Circular route with fuel & cost | **Greedy Deficit Reset** | $\mathcal{O}(N)$ | [`gasStation.java`](./gasStation.java) |
@@ -410,7 +411,7 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (13 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (14 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
 
@@ -442,6 +443,12 @@ Quick lookup guide for competitive programming and technical interviews:
   - **Complexity:** $\mathcal{O}(N \log N)$ time \| $\mathcal{O}(N)$ space
   - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
     Maintain a <code>tails</code> array where <code>tails[k]</code> is the smallest tail of any increasing subsequence of length <code>k + 1</code>. For each element, binary search its insertion position in <code>tails</code> to either extend the longest subsequence or replace an existing tail.
+    </details>
+
+- [ ] **[Word Break](./wordBreak.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N \cdot L^2)$ time \| $\mathcal{O}(N + W)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Define <code>dp[i]</code> as whether prefix <code>s[0..i)</code> can be segmented using <code>wordDict</code>. Store dictionary words in a <code>HashSet</code>, and for each <code>i</code>, check suffixes of length up to <code>maxWordLen</code> where <code>dp[j]</code> is true and <code>s[j..i)</code> is in the set.
     </details>
 
 - [ ] **[House Robber](./houseRobber.java)** `🟡 Medium`
