@@ -3,8 +3,8 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-69+-blue?style=for-the-badge)
-![Easy](https://img.shields.io/badge/Easy-29-brightgreen?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-70+-blue?style=for-the-badge)
+![Easy](https://img.shields.io/badge/Easy-30-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-38-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 69 / 69 Problems Ready
+Progress: [████████████████████████████████████████] 70 / 70 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `18/18`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `12/12`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `13/13`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `17/17`
 
@@ -103,6 +103,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Grouping anagrams / character frequencies | **Sorted String / Frequency Key** | $\mathcal{O}(N \cdot K \log K)$ | [`groupAnagrams.java`](./groupAnagrams.java) |
 | Top K most frequent elements | **HashMap + Frequency Bucket Sort** | $\mathcal{O}(N)$ | [`topKFrequent.java`](./topKFrequent.java) |
 | Unsorted elements where order is not required | **HashSet Lookup** | $\mathcal{O}(N)$ | [`longestConsecutive.java`](./longestConsecutive.java) |
+| Detecting duplicate elements in unsorted array | **HashSet Early Exit** | $\mathcal{O}(N)$ | [`containsDuplicate.java`](./containsDuplicate.java) |
 | Grid manipulation without auxiliary storage | **In-Place Transposition** | $\mathcal{O}(N^2)$ | [`rotateMatrix.java`](./rotateMatrix.java) |
 | Zeroing rows/columns in-place | **First Row & Col As Markers** | $\mathcal{O}(M \times N)$ | [`setMatrixZeroes.java`](./setMatrixZeroes.java) |
 | Grid path combinations from top-left to bottom-right | **1D Rolling Array DP** | $\mathcal{O}(M \times N)$ | [`uniquePaths.java`](./uniquePaths.java) |
@@ -296,9 +297,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>4. ⚡ Prefix Sums & Hashing (7 Problems)</h3></summary>
+<summary><h3>4. ⚡ Prefix Sums & Hashing (8 Problems)</h3></summary>
 
 > **Pattern Essence:** Cumulative aggregations enable $\mathcal{O}(1)$ range queries and frequency-based subarray identification.
+
+- [ ] **[Contains Duplicate](./containsDuplicate.java)** `🟢 Easy`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Insert elements one by one into a <code>HashSet</code>. If <code>set.add(num)</code> returns <code>false</code>, a duplicate is immediately detected in $\mathcal{O}(1)$ average time.
+    </details>
 
 - [ ] **[Top K Frequent Elements](./topKFrequent.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space
