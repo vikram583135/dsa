@@ -3,8 +3,8 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-70+-blue?style=for-the-badge)
-![Easy](https://img.shields.io/badge/Easy-30-brightgreen?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-71+-blue?style=for-the-badge)
+![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-38-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 70 / 70 Problems Ready
+Progress: [████████████████████████████████████████] 71 / 71 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `18/18`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `13/13`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `17/17`
 
@@ -101,6 +101,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Pair summing to target (indices required) | **Complement Hash Map Lookup** | $\mathcal{O}(N)$ | [`twoSum.java`](./twoSum.java) |
 | Continuous subarray sums or frequency matching | **Prefix Sum + HashMap** | $\mathcal{O}(N)$ | [`subArraySumK.java`](./subArraySumK.java) |
 | Grouping anagrams / character frequencies | **Sorted String / Frequency Key** | $\mathcal{O}(N \cdot K \log K)$ | [`groupAnagrams.java`](./groupAnagrams.java) |
+| Checking if two strings are anagrams | **26-Char Frequency Balance** | $\mathcal{O}(N)$ | [`validAnagram.java`](./validAnagram.java) |
 | Top K most frequent elements | **HashMap + Frequency Bucket Sort** | $\mathcal{O}(N)$ | [`topKFrequent.java`](./topKFrequent.java) |
 | Unsorted elements where order is not required | **HashSet Lookup** | $\mathcal{O}(N)$ | [`longestConsecutive.java`](./longestConsecutive.java) |
 | Detecting duplicate elements in unsorted array | **HashSet Early Exit** | $\mathcal{O}(N)$ | [`containsDuplicate.java`](./containsDuplicate.java) |
@@ -297,9 +298,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>4. ⚡ Prefix Sums & Hashing (8 Problems)</h3></summary>
+<summary><h3>4. ⚡ Prefix Sums & Hashing (9 Problems)</h3></summary>
 
 > **Pattern Essence:** Cumulative aggregations enable $\mathcal{O}(1)$ range queries and frequency-based subarray identification.
+
+- [ ] **[Valid Anagram](./validAnagram.java)** `🟢 Easy`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Use a 26-element integer array to increment character counts from <code>s</code> and decrement for <code>t</code> in a single pass. Both strings are anagrams if and only if all 26 counts return to 0.
+    </details>
 
 - [ ] **[Contains Duplicate](./containsDuplicate.java)** `🟢 Easy`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space

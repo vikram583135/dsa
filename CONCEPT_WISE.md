@@ -13,7 +13,7 @@ Each entry links to its standalone Java solution.
 | Two Pointers & Pair/Triplet Scanning | 11 | `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
 | Binary Search | 7 | `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
-| Prefix Sums, Hashing & Running Aggregates | 8 | `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
+| Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 4 | `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 3 | `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 12 | `minCostClimbingStairs`, `climbStairs`, `coinChange`, `lengthOfLIS`, `wordBreak`, `gasStation`, `houseRobber`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 73 problems · 🟢 Easy 33 · 🟡 Medium 38 · 🔴 Hard 2
+**Total:** 74 problems · 🟢 Easy 34 · 🟡 Medium 38 · 🔴 Hard 2
 
 ---
 
@@ -101,6 +101,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`validAnagram.java`](./validAnagram.java) | 🟢 Easy | O(N) time \| O(1) space | 26-char frequency balance array (`+1` for `s`, `-1` for `t`) |
 | [`containsDuplicate.java`](./containsDuplicate.java) | 🟢 Easy | O(N) time \| O(N) space | `HashSet.add()` early duplicate detection |
 | [`topKFrequent.java`](./topKFrequent.java) | 🟡 Medium | O(N) time \| O(N) space | HashMap frequency counts + bucket sort `buckets[1..N]` |
 | [`twoSum.java`](./twoSum.java) | 🟢 Easy | O(N) time \| O(N) space | HashMap complement lookup (`target − nums[i]`) |
@@ -198,11 +199,11 @@ Each entry links to its standalone Java solution.
 | Two Pointers & Pair/Triplet | 4 | 6 | 1 | 11 |
 | Binary Search | 2 | 5 | — | 7 |
 | Sliding Window | — | 4 | 1 | 5 |
-| Prefix Sums & Hashing | 3 | 5 | — | 8 |
+| Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 4 | — | 4 |
 | Intervals & Sorting | — | 3 | — | 3 |
 | Greedy & Kadane's | 3 | 9 | — | 12 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **33** | **38** | **2** | **73** |
+| **Total** | **34** | **38** | **2** | **74** |
