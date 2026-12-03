@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-71+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-72+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-38-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-39-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 71 / 71 Problems Ready
+Progress: [████████████████████████████████████████] 72 / 72 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `18/18`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `17/17`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `18/18`
 
 ---
 
@@ -117,6 +117,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimum cost to climb stairs | **Rolling 1D DP** | $\mathcal{O}(N)$ | [`minCostClimbingStairs.java`](./minCostClimbingStairs.java) |
 | Step combinations with 1 or 2 step choices | **1D Fibonacci State Transition DP** | $\mathcal{O}(N)$ | [`climbStairs.java`](./climbStairs.java) |
 | Non-adjacent element maximization | **1D State Transition DP** | $\mathcal{O}(N)$ | [`houseRobber.java`](./houseRobber.java) |
+| Non-adjacent element maximization (circular array) | **Split Linear 1D DP** | $\mathcal{O}(N)$ | [`houseRobber2.java`](./houseRobber2.java) |
 | Fewest coins / unbounded knapsack | **Bottom-Up 1D DP** | $\mathcal{O}(N \cdot \text{amount})$ | [`coinChange.java`](./coinChange.java) |
 | Longest strictly increasing subsequence | **Patience Sorting + Binary Search** | $\mathcal{O}(N \log N)$ | [`lengthOfLIS.java`](./lengthOfLIS.java) |
 | String segmentation using dictionary words | **1D DP + HashSet Lookup** | $\mathcal{O}(N \cdot L^2)$ | [`wordBreak.java`](./wordBreak.java) |
@@ -425,7 +426,7 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (14 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (15 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
 
@@ -469,6 +470,12 @@ Quick lookup guide for competitive programming and technical interviews:
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
   - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
     Maintain two running variables for max loot up to two houses back (<code>prev2</code>) and up to previous house (<code>prev1</code>). At each step, choose <code>current = max(prev1, prev2 + nums[i])</code>.
+    </details>
+
+- [ ] **[House Robber II](./houseRobber2.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Since the first and last houses are adjacent in a circle, they cannot both be robbed. Run the linear House Robber 1D DP twice—once on <code>nums[0..n-2]</code> and once on <code>nums[1..n-1]</code>—and return the maximum.
     </details>
 
 - [ ] **[Gas Station](./gasStation.java)** `🟡 Medium`

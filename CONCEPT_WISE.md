@@ -16,12 +16,12 @@ Each entry links to its standalone Java solution.
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 4 | `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 3 | `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
-| Greedy & Kadane's-Style | 12 | `minCostClimbingStairs`, `climbStairs`, `coinChange`, `lengthOfLIS`, `wordBreak`, `gasStation`, `houseRobber`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
+| Greedy & Kadane's-Style | 13 | `minCostClimbingStairs`, `climbStairs`, `coinChange`, `lengthOfLIS`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 74 problems · 🟢 Easy 34 · 🟡 Medium 38 · 🔴 Hard 2
+**Total:** 75 problems · 🟢 Easy 34 · 🟡 Medium 39 · 🔴 Hard 2
 
 ---
 
@@ -151,6 +151,7 @@ Each entry links to its standalone Java solution.
 | [`lengthOfLIS.java`](./lengthOfLIS.java) | 🟡 Medium | O(N log N) time \| O(N) space | Patience sorting: binary search `tails` array |
 | [`wordBreak.java`](./wordBreak.java) | 🟡 Medium | O(N · L²) time \| O(N + W) space | 1D DP `dp[i]` checks `dp[j]` + `HashSet` substring match |
 | [`houseRobber.java`](./houseRobber.java) | 🟡 Medium | O(N) time \| O(1) space | 1D DP: `current = max(prev1, prev2 + nums[i])` |
+| [`houseRobber2.java`](./houseRobber2.java) | 🟡 Medium | O(N) time \| O(1) space | Circular DP: `max(rob[0..n-2], rob[1..n-1])` |
 | [`gasStation.java`](./gasStation.java) | 🟡 Medium | O(N) time \| O(1) space | Total check + reset `startIndex` when `currentGas < 0` |
 | [`jumpGame.java`](./jumpGame.java) | 🟡 Medium | O(N) time \| O(1) space | Track `maxReach`; fail if `i > maxReach` |
 | [`jumpGame2.java`](./jumpGame2.java) | 🟡 Medium | O(N) time \| O(1) space | Greedy BFS levels; jump when `i == currentEnd` |
@@ -202,8 +203,8 @@ Each entry links to its standalone Java solution.
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 4 | — | 4 |
 | Intervals & Sorting | — | 3 | — | 3 |
-| Greedy & Kadane's | 3 | 9 | — | 12 |
+| Greedy & Kadane's | 3 | 10 | — | 13 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **38** | **2** | **74** |
+| **Total** | **34** | **39** | **2** | **75** |
