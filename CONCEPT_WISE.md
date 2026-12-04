@@ -10,7 +10,7 @@ Each entry links to its standalone Java solution.
 | Concept | # Problems | Files |
 | :--- | :---: | :--- |
 | Array Basics & Linear Scans | 11 | `arrPr1`, `secLar`, `lestTwice`, `arrPr2`, `arrPr3`, `arrOp`, `lastOcc`, `lenSer1`, `rot`, `arrAdd`, `arrSub` |
-| Two Pointers & Pair/Triplet Scanning | 11 | `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
+| Two Pointers & Pair/Triplet Scanning | 12 | `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
 | Binary Search | 7 | `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 75 problems · 🟢 Easy 34 · 🟡 Medium 39 · 🔴 Hard 2
+**Total:** 76 problems · 🟢 Easy 34 · 🟡 Medium 40 · 🔴 Hard 2
 
 ---
 
@@ -51,6 +51,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`twoSumSorted.java`](./twoSumSorted.java) | 🟡 Medium | O(N) time \| O(1) space | Opposite-end two pointers on sorted array (1-based indices) |
 | [`moveZeroes.java`](./moveZeroes.java) | 🟢 Easy | O(N) time \| O(1) space | Read-write two pointers; swap non-zeros forward in-place |
 | [`validPalindrome.java`](./validPalindrome.java) | 🟢 Easy | O(N) time \| O(1) space | Inward two pointers; skip non-alphanumeric |
 | [`longestPalindrome.java`](./longestPalindrome.java) | 🟡 Medium | O(N²) time \| O(1) space | Expand around center (odd & even palindrome checks) |
@@ -197,7 +198,7 @@ Each entry links to its standalone Java solution.
 | Category | Easy | Medium | Hard | Total |
 | :--- | :---: | :---: | :---: | :---: |
 | Array Basics & Linear Scans | 10 | 1 | — | 11 |
-| Two Pointers & Pair/Triplet | 4 | 6 | 1 | 11 |
+| Two Pointers & Pair/Triplet | 4 | 7 | 1 | 12 |
 | Binary Search | 2 | 5 | — | 7 |
 | Sliding Window | — | 4 | 1 | 5 |
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
@@ -207,4 +208,4 @@ Each entry links to its standalone Java solution.
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **39** | **2** | **75** |
+| **Total** | **34** | **40** | **2** | **76** |
