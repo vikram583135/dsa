@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-73+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-74+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-40-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-41-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 73 / 73 Problems Ready
+Progress: [████████████████████████████████████████] 74 / 74 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `19/19`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `18/18`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `19/19`
 
 ---
 
@@ -117,6 +117,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Maximum product of contiguous subarray | **Modified Kadane's (Max/Min Swap)** | $\mathcal{O}(N)$ | [`maxProductSubArray.java`](./maxProductSubArray.java) |
 | Minimum cost to climb stairs | **Rolling 1D DP** | $\mathcal{O}(N)$ | [`minCostClimbingStairs.java`](./minCostClimbingStairs.java) |
 | Step combinations with 1 or 2 step choices | **1D Fibonacci State Transition DP** | $\mathcal{O}(N)$ | [`climbStairs.java`](./climbStairs.java) |
+| Counting digit-to-letter decoding combinations | **1D State Transition DP** | $\mathcal{O}(N)$ | [`numDecodings.java`](./numDecodings.java) |
 | Non-adjacent element maximization | **1D State Transition DP** | $\mathcal{O}(N)$ | [`houseRobber.java`](./houseRobber.java) |
 | Non-adjacent element maximization (circular array) | **Split Linear 1D DP** | $\mathcal{O}(N)$ | [`houseRobber2.java`](./houseRobber2.java) |
 | Fewest coins / unbounded knapsack | **Bottom-Up 1D DP** | $\mathcal{O}(N \cdot \text{amount})$ | [`coinChange.java`](./coinChange.java) |
@@ -433,7 +434,7 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (15 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (16 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
 
@@ -447,6 +448,12 @@ Quick lookup guide for competitive programming and technical interviews:
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
   - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
     Base cases: 1 way for 1 step, 2 ways for 2 steps. Each subsequent step $i$ is reached from step $i-1$ or step $i-2$, yielding <code>curr = prev1 + prev2</code> in $\mathcal{O}(1)$ space.
+    </details>
+
+- [ ] **[Decode Ways](./numDecodings.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Track the number of decoding ways for the previous two positions (<code>prev2</code> and <code>prev1</code>). Add <code>prev1</code> if the current single digit is non-zero (1–9), and add <code>prev2</code> if the last two digits form a valid code between 10 and 26.
     </details>
 
 - [ ] **[Best Time to Buy and Sell Stock](./maxProfit.java)** `🟢 Easy`

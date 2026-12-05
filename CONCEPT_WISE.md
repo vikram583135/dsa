@@ -16,12 +16,12 @@ Each entry links to its standalone Java solution.
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 4 | `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 3 | `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
-| Greedy & Kadane's-Style | 13 | `minCostClimbingStairs`, `climbStairs`, `coinChange`, `lengthOfLIS`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
+| Greedy & Kadane's-Style | 14 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `lengthOfLIS`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 76 problems · 🟢 Easy 34 · 🟡 Medium 40 · 🔴 Hard 2
+**Total:** 77 problems · 🟢 Easy 34 · 🟡 Medium 41 · 🔴 Hard 2
 
 ---
 
@@ -147,6 +147,7 @@ Each entry links to its standalone Java solution.
 | :--- | :---: | :--- | :--- |
 | [`minCostClimbingStairs.java`](./minCostClimbingStairs.java) | 🟢 Easy | O(N) time \| O(1) space | Minimum cost to reach each step from the preceding two |
 | [`climbStairs.java`](./climbStairs.java) | 🟢 Easy | O(N) time \| O(1) space | Fibonacci 1D DP: `curr = prev1 + prev2` |
+| [`numDecodings.java`](./numDecodings.java) | 🟡 Medium | O(N) time \| O(1) space | 1D DP: 1-digit (1–9) + 2-digit (10–26) transitions |
 | [`maxProfit.java`](./maxProfit.java) | 🟢 Easy | O(N) time \| O(1) space | Track `minPrice`; update `maxProfit = max(maxProfit, price - minPrice)` |
 | [`coinChange.java`](./coinChange.java) | 🟡 Medium | O(N · amount) time \| O(amount) space | Bottom-up DP: `dp[i] = min(dp[i], dp[i - coin] + 1)` |
 | [`lengthOfLIS.java`](./lengthOfLIS.java) | 🟡 Medium | O(N log N) time \| O(N) space | Patience sorting: binary search `tails` array |
@@ -204,8 +205,8 @@ Each entry links to its standalone Java solution.
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 4 | — | 4 |
 | Intervals & Sorting | — | 3 | — | 3 |
-| Greedy & Kadane's | 3 | 10 | — | 13 |
+| Greedy & Kadane's | 3 | 11 | — | 14 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **40** | **2** | **76** |
+| **Total** | **34** | **41** | **2** | **77** |
