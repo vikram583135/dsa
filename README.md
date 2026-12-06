@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-74+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-75+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-41-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-42-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 74 / 74 Problems Ready
+Progress: [████████████████████████████████████████] 75 / 75 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `19/19`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `19/19`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `20/20`
 
 ---
 
@@ -121,6 +121,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Non-adjacent element maximization | **1D State Transition DP** | $\mathcal{O}(N)$ | [`houseRobber.java`](./houseRobber.java) |
 | Non-adjacent element maximization (circular array) | **Split Linear 1D DP** | $\mathcal{O}(N)$ | [`houseRobber2.java`](./houseRobber2.java) |
 | Fewest coins / unbounded knapsack | **Bottom-Up 1D DP** | $\mathcal{O}(N \cdot \text{amount})$ | [`coinChange.java`](./coinChange.java) |
+| Equal-sum subset partitioning (0/1 knapsack) | **Backward 1D Subset Sum DP** | $\mathcal{O}(N \cdot \text{sum})$ | [`canPartition.java`](./canPartition.java) |
 | Longest strictly increasing subsequence | **Patience Sorting + Binary Search** | $\mathcal{O}(N \log N)$ | [`lengthOfLIS.java`](./lengthOfLIS.java) |
 | String segmentation using dictionary words | **1D DP + HashSet Lookup** | $\mathcal{O}(N \cdot L^2)$ | [`wordBreak.java`](./wordBreak.java) |
 | Array jumping / reachability | **Greedy Max Reach** | $\mathcal{O}(N)$ | [`jumpGame.java`](./jumpGame.java) |
@@ -434,7 +435,7 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (16 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (17 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
 
@@ -466,6 +467,12 @@ Quick lookup guide for competitive programming and technical interviews:
   - **Complexity:** $\mathcal{O}(N \cdot \text{amount})$ time \| $\mathcal{O}(\text{amount})$ space
   - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
     Build an array <code>dp[0..amount]</code> initialized with a sentinel (<code>amount + 1</code>). For each amount <code>i</code> and coin denomination, update <code>dp[i] = min(dp[i], dp[i - coin] + 1)</code>.
+    </details>
+
+- [ ] **[Partition Equal Subset Sum](./canPartition.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N \cdot \text{sum})$ time \| $\mathcal{O}(\text{sum})$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    If total sum is odd, return <code>false</code>. Otherwise, search for a subset summing to <code>target = totalSum / 2</code> using a 1D boolean DP array iterated backward from <code>target</code> down to <code>num</code> so each element is used at most once.
     </details>
 
 - [ ] **[Longest Increasing Subsequence](./lengthOfLIS.java)** `🟡 Medium`
