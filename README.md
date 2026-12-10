@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-76+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-77+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-43-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-44-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 76 / 76 Problems Ready
+Progress: [████████████████████████████████████████] 77 / 77 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `19/19`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `21/21`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `22/22`
 
 ---
 
@@ -124,6 +124,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Counting coin combinations for target amount | **Unbounded Knapsack 1D DP** | $\mathcal{O}(N \cdot \text{amount})$ | [`coinChange2.java`](./coinChange2.java) |
 | Equal-sum subset partitioning (0/1 knapsack) | **Backward 1D Subset Sum DP** | $\mathcal{O}(N \cdot \text{sum})$ | [`canPartition.java`](./canPartition.java) |
 | Longest strictly increasing subsequence | **Patience Sorting + Binary Search** | $\mathcal{O}(N \log N)$ | [`lengthOfLIS.java`](./lengthOfLIS.java) |
+| Longest common subsequence between two strings | **Space-Optimized 2D DP** | $\mathcal{O}(M \times N)$ | [`longestCommonSubsequence.java`](./longestCommonSubsequence.java) |
 | String segmentation using dictionary words | **1D DP + HashSet Lookup** | $\mathcal{O}(N \cdot L^2)$ | [`wordBreak.java`](./wordBreak.java) |
 | Array jumping / reachability | **Greedy Max Reach** | $\mathcal{O}(N)$ | [`jumpGame.java`](./jumpGame.java) |
 | Minimum jumps to reach end of array | **Greedy BFS Window Jump** | $\mathcal{O}(N)$ | [`jumpGame2.java`](./jumpGame2.java) |
@@ -436,7 +437,7 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (18 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (19 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
 
@@ -486,6 +487,12 @@ Quick lookup guide for competitive programming and technical interviews:
   - **Complexity:** $\mathcal{O}(N \log N)$ time \| $\mathcal{O}(N)$ space
   - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
     Maintain a <code>tails</code> array where <code>tails[k]</code> is the smallest tail of any increasing subsequence of length <code>k + 1</code>. For each element, binary search its insertion position in <code>tails</code> to either extend the longest subsequence or replace an existing tail.
+    </details>
+
+- [ ] **[Longest Common Subsequence](./longestCommonSubsequence.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(M \times N)$ time \| $\mathcal{O}(\min(M, N))$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    If <code>text1[i-1] == text2[j-1]</code>, extend the diagonal match (<code>1 + dp[i-1][j-1]</code>); otherwise take <code>max(dp[i-1][j], dp[i][j-1])</code>. Optimize space to a single 1D array using a <code>prevDiag</code> variable.
     </details>
 
 - [ ] **[Word Break](./wordBreak.java)** `🟡 Medium`
