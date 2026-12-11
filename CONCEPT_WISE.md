@@ -16,12 +16,12 @@ Each entry links to its standalone Java solution.
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 4 | `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 3 | `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
-| Greedy & Kadane's-Style | 17 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
+| Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 80 problems · 🟢 Easy 34 · 🟡 Medium 44 · 🔴 Hard 2
+**Total:** 81 problems · 🟢 Easy 34 · 🟡 Medium 45 · 🔴 Hard 2
 
 ---
 
@@ -154,6 +154,7 @@ Each entry links to its standalone Java solution.
 | [`canPartition.java`](./canPartition.java) | 🟡 Medium | O(N · sum) time \| O(sum) space | 0/1 Knapsack DP: backward scan `dp[s] |= dp[s - num]` |
 | [`lengthOfLIS.java`](./lengthOfLIS.java) | 🟡 Medium | O(N log N) time \| O(N) space | Patience sorting: binary search `tails` array |
 | [`longestCommonSubsequence.java`](./longestCommonSubsequence.java) | 🟡 Medium | O(M×N) time \| O(min(M,N)) space | Space-optimized 2D DP with `prevDiag` tracker |
+| [`editDistance.java`](./editDistance.java) | 🟡 Medium | O(M×N) time \| O(min(M,N)) space | Space-optimized Levenshtein 2D DP with `prevDiag` |
 | [`wordBreak.java`](./wordBreak.java) | 🟡 Medium | O(N · L²) time \| O(N + W) space | 1D DP `dp[i]` checks `dp[j]` + `HashSet` substring match |
 | [`houseRobber.java`](./houseRobber.java) | 🟡 Medium | O(N) time \| O(1) space | 1D DP: `current = max(prev1, prev2 + nums[i])` |
 | [`houseRobber2.java`](./houseRobber2.java) | 🟡 Medium | O(N) time \| O(1) space | Circular DP: `max(rob[0..n-2], rob[1..n-1])` |
@@ -208,8 +209,8 @@ Each entry links to its standalone Java solution.
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 4 | — | 4 |
 | Intervals & Sorting | — | 3 | — | 3 |
-| Greedy & Kadane's | 3 | 14 | — | 17 |
+| Greedy & Kadane's | 3 | 15 | — | 18 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **44** | **2** | **80** |
+| **Total** | **34** | **45** | **2** | **81** |
