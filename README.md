@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-78+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-79+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-45-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-46-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,13 +22,13 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 78 / 78 Problems Ready
+Progress: [████████████████████████████████████████] 79 / 79 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `19/19`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
-- [ ] **Phase 4: 2D Matrix & Intervals** — `7/7`
+- [ ] **Phase 4: 2D Matrix & Intervals** — `8/8`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
 ---
@@ -109,6 +109,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Grid manipulation without auxiliary storage | **In-Place Transposition** | $\mathcal{O}(N^2)$ | [`rotateMatrix.java`](./rotateMatrix.java) |
 | Zeroing rows/columns in-place | **First Row & Col As Markers** | $\mathcal{O}(M \times N)$ | [`setMatrixZeroes.java`](./setMatrixZeroes.java) |
 | Grid path combinations from top-left to bottom-right | **1D Rolling Array DP** | $\mathcal{O}(M \times N)$ | [`uniquePaths.java`](./uniquePaths.java) |
+| Minimum cost path in weighted 2D grid | **1D Rolling Array Grid DP** | $\mathcal{O}(M \times N)$ | [`minPathSum.java`](./minPathSum.java) |
 | Overlapping time ranges, meetings, or segments | **Sorting by Start Time** | $\mathcal{O}(N \log N)$ | [`mergeIntervals.java`](./mergeIntervals.java) |
 | Insert interval into sorted non-overlapping list | **Linear Merge & Scan** | $\mathcal{O}(N)$ | [`insertInterval.java`](./insertInterval.java) |
 | Minimizing interval overlaps / scheduling | **Greedy Sort by End Time** | $\mathcal{O}(N \log N)$ | [`eraseOverlapIntervals.java`](./eraseOverlapIntervals.java) |
@@ -375,9 +376,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>5. 🔄 2D Matrix & Grids (4 Problems)</h3></summary>
+<summary><h3>5. 🔄 2D Matrix & Grids (5 Problems)</h3></summary>
 
 > **Pattern Essence:** Transform and traverse 2D arrays with constant space in-place manipulation.
+
+- [ ] **[Minimum Path Sum](./minPathSum.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(M \times N)$ time \| $\mathcal{O}(N)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Initialize a 1D array <code>dp</code> of size $N$ with the cumulative sum of the first row. For each subsequent row, update <code>dp[0] += grid[i][0]</code> and then <code>dp[j] = grid[i][j] + min(dp[j], dp[j - 1])</code>.
+    </details>
 
 - [ ] **[Unique Paths](./uniquePaths.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(M \times N)$ time \| $\mathcal{O}(N)$ space
