@@ -14,14 +14,14 @@ Each entry links to its standalone Java solution.
 | Binary Search | 7 | `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
-| 2D Matrix & Grids | 5 | `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
+| 2D Matrix & Grids | 6 | `numIslands`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 3 | `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 82 problems · 🟢 Easy 34 · 🟡 Medium 46 · 🔴 Hard 2
+**Total:** 83 problems · 🟢 Easy 34 · 🟡 Medium 47 · 🔴 Hard 2
 
 ---
 
@@ -120,6 +120,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`numIslands.java`](./numIslands.java) | 🟡 Medium | O(M×N) time \| O(M×N) stack | In-place DFS flood fill sinking `'1'` → `'0'` |
 | [`minPathSum.java`](./minPathSum.java) | 🟡 Medium | O(M×N) time \| O(N) space | 1D rolling array DP: `grid[i][j] + min(dp[j], dp[j−1])` |
 | [`uniquePaths.java`](./uniquePaths.java) | 🟡 Medium | O(M×N) time \| O(N) space | 1D rolling array DP: `dp[j] += dp[j−1]` |
 | [`setMatrixZeroes.java`](./setMatrixZeroes.java) | 🟡 Medium | O(M×N) time \| O(1) space | First row/col as markers + flags |
@@ -208,10 +209,10 @@ Each entry links to its standalone Java solution.
 | Binary Search | 2 | 5 | — | 7 |
 | Sliding Window | — | 4 | 1 | 5 |
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
-| 2D Matrix & Grids | — | 5 | — | 5 |
+| 2D Matrix & Grids | — | 6 | — | 6 |
 | Intervals & Sorting | — | 3 | — | 3 |
 | Greedy & Kadane's | 3 | 15 | — | 18 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **46** | **2** | **82** |
+| **Total** | **34** | **47** | **2** | **83** |
