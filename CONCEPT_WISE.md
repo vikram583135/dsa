@@ -14,14 +14,14 @@ Each entry links to its standalone Java solution.
 | Binary Search | 7 | `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
-| 2D Matrix & Grids | 7 | `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
+| 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 3 | `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 84 problems · 🟢 Easy 34 · 🟡 Medium 48 · 🔴 Hard 2
+**Total:** 85 problems · 🟢 Easy 34 · 🟡 Medium 49 · 🔴 Hard 2
 
 ---
 
@@ -120,6 +120,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`rottingOranges.java`](./rottingOranges.java) | 🟡 Medium | O(M×N) time \| O(M×N) space | Multi-source BFS tracking fresh count per minute |
 | [`numIslands.java`](./numIslands.java) | 🟡 Medium | O(M×N) time \| O(M×N) stack | In-place DFS flood fill sinking `'1'` → `'0'` |
 | [`maxAreaOfIsland.java`](./maxAreaOfIsland.java) | 🟡 Medium | O(M×N) time \| O(M×N) stack | In-place DFS flood fill returning `1 + sum(neighbors)` |
 | [`minPathSum.java`](./minPathSum.java) | 🟡 Medium | O(M×N) time \| O(N) space | 1D rolling array DP: `grid[i][j] + min(dp[j], dp[j−1])` |
@@ -210,10 +211,10 @@ Each entry links to its standalone Java solution.
 | Binary Search | 2 | 5 | — | 7 |
 | Sliding Window | — | 4 | 1 | 5 |
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
-| 2D Matrix & Grids | — | 7 | — | 7 |
+| 2D Matrix & Grids | — | 8 | — | 8 |
 | Intervals & Sorting | — | 3 | — | 3 |
 | Greedy & Kadane's | 3 | 15 | — | 18 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **48** | **2** | **84** |
+| **Total** | **34** | **49** | **2** | **85** |

@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-81+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-82+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-48-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-49-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,13 +22,13 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 81 / 81 Problems Ready
+Progress: [████████████████████████████████████████] 82 / 82 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `19/19`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
-- [ ] **Phase 4: 2D Matrix & Intervals** — `10/10`
+- [ ] **Phase 4: 2D Matrix & Intervals** — `11/11`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
 ---
@@ -112,6 +112,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimum cost path in weighted 2D grid | **1D Rolling Array Grid DP** | $\mathcal{O}(M \times N)$ | [`minPathSum.java`](./minPathSum.java) |
 | Counting connected components in a 2D grid | **In-Place Grid DFS Flood Fill** | $\mathcal{O}(M \times N)$ | [`numIslands.java`](./numIslands.java) |
 | Largest connected component area in a 2D grid | **In-Place Grid DFS Area Count** | $\mathcal{O}(M \times N)$ | [`maxAreaOfIsland.java`](./maxAreaOfIsland.java) |
+| Multi-source level-order spread on a 2D grid | **Multi-Source Grid BFS** | $\mathcal{O}(M \times N)$ | [`rottingOranges.java`](./rottingOranges.java) |
 | Overlapping time ranges, meetings, or segments | **Sorting by Start Time** | $\mathcal{O}(N \log N)$ | [`mergeIntervals.java`](./mergeIntervals.java) |
 | Insert interval into sorted non-overlapping list | **Linear Merge & Scan** | $\mathcal{O}(N)$ | [`insertInterval.java`](./insertInterval.java) |
 | Minimizing interval overlaps / scheduling | **Greedy Sort by End Time** | $\mathcal{O}(N \log N)$ | [`eraseOverlapIntervals.java`](./eraseOverlapIntervals.java) |
@@ -378,9 +379,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>5. 🔄 2D Matrix & Grids (7 Problems)</h3></summary>
+<summary><h3>5. 🔄 2D Matrix & Grids (8 Problems)</h3></summary>
 
 > **Pattern Essence:** Transform and traverse 2D arrays with constant space in-place manipulation.
+
+- [ ] **[Rotting Oranges](./rottingOranges.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(M \times N)$ time \| $\mathcal{O}(M \times N)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Enqueue all initially rotten oranges (<code>2</code>) into a queue and count fresh oranges (<code>1</code>). Run level-order multi-source BFS where each level represents 1 minute, infecting adjacent fresh cells until none remain or the queue empties.
+    </details>
 
 - [ ] **[Number of Islands](./numIslands.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(M \times N)$ time \| $\mathcal{O}(M \times N)$ stack space
