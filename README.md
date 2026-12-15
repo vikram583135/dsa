@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-82+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-83+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-49-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-50-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,11 +22,11 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 82 / 82 Problems Ready
+Progress: [████████████████████████████████████████] 83 / 83 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
-- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `19/19`
+- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `20/20`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `11/11`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
@@ -90,6 +90,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Palindrome verification ignoring non-alphanumeric | **Inward Two Pointers** | $\mathcal{O}(N)$ | [`validPalindrome.java`](./validPalindrome.java) |
 | Longest palindromic substring | **Expand Around Center Pointers** | $\mathcal{O}(N^2)$ | [`longestPalindrome.java`](./longestPalindrome.java) |
 | Sorted or monotonic sequence looking for target/peak | **Binary Search** | $\mathcal{O}(\log N)$ | [`searchRotatedSortedArray.java`](./searchRotatedSortedArray.java) |
+| Minimum rate/capacity satisfying monotonic constraint | **Binary Search on Answer Space** | $\mathcal{O}(N \log M)$ | [`minEatingSpeed.java`](./minEatingSpeed.java) |
 | Integer square root | **Binary Search on the Answer** | $\mathcal{O}(\log N)$ | [`sqrtX.java`](./sqrtX.java) |
 | Insertion position in a sorted array | **Lower Bound Binary Search** | $\mathcal{O}(\log N)$ | [`searchInsert.java`](./searchInsert.java) |
 | Minimum element in rotated sorted array | **Pivot Boundary Binary Search** | $\mathcal{O}(\log N)$ | [`findMinRotated.java`](./findMinRotated.java) |
@@ -223,9 +224,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>2. 🔍 Binary Search (7 Problems)</h3></summary>
+<summary><h3>2. 🔍 Binary Search (8 Problems)</h3></summary>
 
 > **Pattern Essence:** Halve the search domain each iteration on sorted arrays, partitioned spaces, or monotonic answer ranges.
+
+- [ ] **[Koko Eating Bananas](./minEatingSpeed.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N \log(\max))$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Binary search the eating speed $K$ over $[1, \max(piles)]$. For a candidate speed <code>mid</code>, compute total hours using ceiling division <code>(pile + mid - 1) / mid</code>; if total hours $\le H$, try a smaller speed.
+    </details>
 
 - [ ] **[Integer Square Root](./sqrtX.java)** `🟢 Easy`
   - **Complexity:** $\mathcal{O}(\log N)$ time \| $\mathcal{O}(1)$ space
