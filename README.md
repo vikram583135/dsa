@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-83+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-84+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-50-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-51-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,11 +22,11 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 83 / 83 Problems Ready
+Progress: [████████████████████████████████████████] 84 / 84 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
-- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `20/20`
+- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `21/21`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `11/11`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
@@ -91,6 +91,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Longest palindromic substring | **Expand Around Center Pointers** | $\mathcal{O}(N^2)$ | [`longestPalindrome.java`](./longestPalindrome.java) |
 | Sorted or monotonic sequence looking for target/peak | **Binary Search** | $\mathcal{O}(\log N)$ | [`searchRotatedSortedArray.java`](./searchRotatedSortedArray.java) |
 | Minimum rate/capacity satisfying monotonic constraint | **Binary Search on Answer Space** | $\mathcal{O}(N \log M)$ | [`minEatingSpeed.java`](./minEatingSpeed.java) |
+| Minimum ship capacity for sequential D-day load | **Binary Search on Capacity Range** | $\mathcal{O}(N \log S)$ | [`shipWithinDays.java`](./shipWithinDays.java) |
 | Integer square root | **Binary Search on the Answer** | $\mathcal{O}(\log N)$ | [`sqrtX.java`](./sqrtX.java) |
 | Insertion position in a sorted array | **Lower Bound Binary Search** | $\mathcal{O}(\log N)$ | [`searchInsert.java`](./searchInsert.java) |
 | Minimum element in rotated sorted array | **Pivot Boundary Binary Search** | $\mathcal{O}(\log N)$ | [`findMinRotated.java`](./findMinRotated.java) |
@@ -224,9 +225,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>2. 🔍 Binary Search (8 Problems)</h3></summary>
+<summary><h3>2. 🔍 Binary Search (9 Problems)</h3></summary>
 
 > **Pattern Essence:** Halve the search domain each iteration on sorted arrays, partitioned spaces, or monotonic answer ranges.
+
+- [ ] **[Capacity To Ship Packages Within D Days](./shipWithinDays.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N \log S)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Binary search the ship capacity between <code>max(weights)</code> and <code>sum(weights)</code>. For each candidate <code>mid</code>, greedily count days needed to ship packages in order; if $\le D$, try a smaller capacity.
+    </details>
 
 - [ ] **[Koko Eating Bananas](./minEatingSpeed.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N \log(\max))$ time \| $\mathcal{O}(1)$ space

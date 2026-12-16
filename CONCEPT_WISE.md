@@ -11,7 +11,7 @@ Each entry links to its standalone Java solution.
 | :--- | :---: | :--- |
 | Array Basics & Linear Scans | 11 | `arrPr1`, `secLar`, `lestTwice`, `arrPr2`, `arrPr3`, `arrOp`, `lastOcc`, `lenSer1`, `rot`, `arrAdd`, `arrSub` |
 | Two Pointers & Pair/Triplet Scanning | 12 | `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
-| Binary Search | 8 | `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
+| Binary Search | 9 | `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 86 problems · 🟢 Easy 34 · 🟡 Medium 50 · 🔴 Hard 2
+**Total:** 87 problems · 🟢 Easy 34 · 🟡 Medium 51 · 🔴 Hard 2
 
 ---
 
@@ -72,6 +72,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`shipWithinDays.java`](./shipWithinDays.java) | 🟡 Medium | O(N log S) time \| O(1) space | Binary search on capacity `[max(w), sum(w)]` with greedy load check |
 | [`minEatingSpeed.java`](./minEatingSpeed.java) | 🟡 Medium | O(N log M) time \| O(1) space | Binary search on monotonic speed `[1, max(piles)]` |
 | [`sqrtX.java`](./sqrtX.java) | 🟢 Easy | O(log N) time \| O(1) space | Binary search for the largest integer whose square does not exceed N |
 | [`searchInsert.java`](./searchInsert.java) | 🟢 Easy | O(log N) time \| O(1) space | Lower bound binary search for the first value at least the target |
@@ -209,7 +210,7 @@ Each entry links to its standalone Java solution.
 | :--- | :---: | :---: | :---: | :---: |
 | Array Basics & Linear Scans | 10 | 1 | — | 11 |
 | Two Pointers & Pair/Triplet | 4 | 7 | 1 | 12 |
-| Binary Search | 2 | 6 | — | 8 |
+| Binary Search | 2 | 7 | — | 9 |
 | Sliding Window | — | 4 | 1 | 5 |
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 8 | — | 8 |
@@ -218,4 +219,4 @@ Each entry links to its standalone Java solution.
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **50** | **2** | **86** |
+| **Total** | **34** | **51** | **2** | **87** |
