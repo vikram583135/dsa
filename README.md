@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-85+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-86+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-51-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-52-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-3-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,11 +22,11 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 85 / 85 Problems Ready
+Progress: [████████████████████████████████████████] 86 / 86 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
-- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `22/22`
+- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `11/11`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
@@ -93,6 +93,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimum rate/capacity satisfying monotonic constraint | **Binary Search on Answer Space** | $\mathcal{O}(N \log M)$ | [`minEatingSpeed.java`](./minEatingSpeed.java) |
 | Minimum ship capacity for sequential D-day load | **Binary Search on Capacity Range** | $\mathcal{O}(N \log S)$ | [`shipWithinDays.java`](./shipWithinDays.java) |
 | Minimize largest subarray sum across K splits | **Binary Search + Greedy Partition** | $\mathcal{O}(N \log S)$ | [`splitArrayLargestSum.java`](./splitArrayLargestSum.java) |
+| Unique element in sorted array of pairs | **Even-Index Parity Binary Search** | $\mathcal{O}(\log N)$ | [`singleNonDuplicate.java`](./singleNonDuplicate.java) |
 | Integer square root | **Binary Search on the Answer** | $\mathcal{O}(\log N)$ | [`sqrtX.java`](./sqrtX.java) |
 | Insertion position in a sorted array | **Lower Bound Binary Search** | $\mathcal{O}(\log N)$ | [`searchInsert.java`](./searchInsert.java) |
 | Minimum element in rotated sorted array | **Pivot Boundary Binary Search** | $\mathcal{O}(\log N)$ | [`findMinRotated.java`](./findMinRotated.java) |
@@ -226,9 +227,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>2. 🔍 Binary Search (10 Problems)</h3></summary>
+<summary><h3>2. 🔍 Binary Search (11 Problems)</h3></summary>
 
 > **Pattern Essence:** Halve the search domain each iteration on sorted arrays, partitioned spaces, or monotonic answer ranges.
+
+- [ ] **[Single Element in a Sorted Array](./singleNonDuplicate.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(\log N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Before the unique element, pairs start at even indices. Force <code>mid</code> to be even (<code>if (mid % 2 == 1) mid--</code>): if <code>nums[mid] == nums[mid + 1]</code>, the unique element lies to the right (<code>low = mid + 2</code>); otherwise <code>high = mid</code>.
+    </details>
 
 - [ ] **[Split Array Largest Sum](./splitArrayLargestSum.java)** `🔴 Hard`
   - **Complexity:** $\mathcal{O}(N \log S)$ time \| $\mathcal{O}(1)$ space
