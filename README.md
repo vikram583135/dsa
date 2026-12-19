@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-86+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-87+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-31-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-52-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-53-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-3-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,13 +22,13 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 86 / 86 Problems Ready
+Progress: [████████████████████████████████████████] 87 / 87 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
-- [ ] **Phase 4: 2D Matrix & Intervals** — `11/11`
+- [ ] **Phase 4: 2D Matrix & Intervals** — `12/12`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
 ---
@@ -120,6 +120,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Overlapping time ranges, meetings, or segments | **Sorting by Start Time** | $\mathcal{O}(N \log N)$ | [`mergeIntervals.java`](./mergeIntervals.java) |
 | Insert interval into sorted non-overlapping list | **Linear Merge & Scan** | $\mathcal{O}(N)$ | [`insertInterval.java`](./insertInterval.java) |
 | Minimizing interval overlaps / scheduling | **Greedy Sort by End Time** | $\mathcal{O}(N \log N)$ | [`eraseOverlapIntervals.java`](./eraseOverlapIntervals.java) |
+| Peak concurrent meetings / minimum rooms | **Chronological Two-Pointer Sweep** | $\mathcal{O}(N \log N)$ | [`minMeetingRooms.java`](./minMeetingRooms.java) |
 | Best time to buy & sell stock (single pass) | **Greedy Running Minimum** | $\mathcal{O}(N)$ | [`maxProfit.java`](./maxProfit.java) |
 | Largest/smallest subarray sum on linear sequence | **Kadane's Greedy Scan** | $\mathcal{O}(N)$ | [`maxSubArray.java`](./maxSubArray.java) |
 | Maximum product of contiguous subarray | **Modified Kadane's (Max/Min Swap)** | $\mathcal{O}(N)$ | [`maxProductSubArray.java`](./maxProductSubArray.java) |
@@ -466,9 +467,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>6. ⏱️ Intervals & Sorting (3 Problems)</h3></summary>
+<summary><h3>6. ⏱️ Intervals & Sorting (4 Problems)</h3></summary>
 
 > **Pattern Essence:** Order intervals chronologically to resolve overlap conflicts in linear sweeps.
+
+- [ ] **[Meeting Rooms II](./minMeetingRooms.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N \log N)$ time \| $\mathcal{O}(N)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Split and sort start times and end times independently. Sweep with two pointers: if <code>starts[s] &lt; ends[e]</code>, allocate a room (<code>used++</code>, <code>s++</code>); otherwise free a room (<code>used--</code>, <code>e++</code>) and track the peak count.
+    </details>
 
 - [ ] **[Insert Interval](./insertInterval.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space
