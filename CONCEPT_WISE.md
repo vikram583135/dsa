@@ -15,13 +15,13 @@ Each entry links to its standalone Java solution.
 | Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
-| Intervals & Sorting | 4 | `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
+| Intervals & Sorting | 5 | `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 90 problems · 🟢 Easy 34 · 🟡 Medium 53 · 🔴 Hard 3
+**Total:** 91 problems · 🟢 Easy 35 · 🟡 Medium 53 · 🔴 Hard 3
 
 ---
 
@@ -141,6 +141,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`canAttendMeetings.java`](./canAttendMeetings.java) | 🟢 Easy | O(N log N) time \| O(1) space | Sort by start time; check adjacent pairs for overlap |
 | [`minMeetingRooms.java`](./minMeetingRooms.java) | 🟡 Medium | O(N log N) time \| O(N) space | Sort `starts[]` & `ends[]`; two-pointer sweep for peak overlap |
 | [`insertInterval.java`](./insertInterval.java) | 🟡 Medium | O(N) time \| O(N) space | Add left + merge overlapping + add right |
 | [`mergeIntervals.java`](./mergeIntervals.java) | 🟡 Medium | O(N log N) time \| O(N) space | Sort by start; merge when `prev.end ≥ curr.start` |
@@ -217,9 +218,9 @@ Each entry links to its standalone Java solution.
 | Sliding Window | — | 4 | 1 | 5 |
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 8 | — | 8 |
-| Intervals & Sorting | — | 4 | — | 4 |
+| Intervals & Sorting | 1 | 4 | — | 5 |
 | Greedy & Kadane's | 3 | 15 | — | 18 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **34** | **53** | **3** | **90** |
+| **Total** | **35** | **53** | **3** | **91** |
