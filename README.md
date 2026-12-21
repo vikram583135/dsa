@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-88+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-89+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-53-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-54-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-3-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,13 +22,13 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 88 / 88 Problems Ready
+Progress: [████████████████████████████████████████] 89 / 89 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
-- [ ] **Phase 4: 2D Matrix & Intervals** — `13/13`
+- [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
 ---
@@ -122,6 +122,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimizing interval overlaps / scheduling | **Greedy Sort by End Time** | $\mathcal{O}(N \log N)$ | [`eraseOverlapIntervals.java`](./eraseOverlapIntervals.java) |
 | Peak concurrent meetings / minimum rooms | **Chronological Two-Pointer Sweep** | $\mathcal{O}(N \log N)$ | [`minMeetingRooms.java`](./minMeetingRooms.java) |
 | Check if any two intervals overlap | **Sort by Start + Adjacent Check** | $\mathcal{O}(N \log N)$ | [`canAttendMeetings.java`](./canAttendMeetings.java) |
+| Minimum points/arrows to pierce all intervals | **Greedy Sort by End (Touching Counts)** | $\mathcal{O}(N \log N)$ | [`findMinArrowShots.java`](./findMinArrowShots.java) |
 | Best time to buy & sell stock (single pass) | **Greedy Running Minimum** | $\mathcal{O}(N)$ | [`maxProfit.java`](./maxProfit.java) |
 | Largest/smallest subarray sum on linear sequence | **Kadane's Greedy Scan** | $\mathcal{O}(N)$ | [`maxSubArray.java`](./maxSubArray.java) |
 | Maximum product of contiguous subarray | **Modified Kadane's (Max/Min Swap)** | $\mathcal{O}(N)$ | [`maxProductSubArray.java`](./maxProductSubArray.java) |
@@ -468,9 +469,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>6. ⏱️ Intervals & Sorting (5 Problems)</h3></summary>
+<summary><h3>6. ⏱️ Intervals & Sorting (6 Problems)</h3></summary>
 
 > **Pattern Essence:** Order intervals chronologically to resolve overlap conflicts in linear sweeps.
+
+- [ ] **[Minimum Number of Arrows to Burst Balloons](./findMinArrowShots.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N \log N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Sort intervals by end coordinate using <code>Integer.compare</code> to prevent overflow. Shoot the first arrow at <code>points[0][1]</code>; whenever <code>points[i][0] &gt; arrowPos</code>, shoot a new arrow at <code>points[i][1]</code>.
+    </details>
 
 - [ ] **[Meeting Rooms](./canAttendMeetings.java)** `🟢 Easy`
   - **Complexity:** $\mathcal{O}(N \log N)$ time \| $\mathcal{O}(1)$ space
