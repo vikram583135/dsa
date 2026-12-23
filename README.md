@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-89+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-90+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-54-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-55-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-3-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 89 / 89 Problems Ready
+Progress: [████████████████████████████████████████] 90 / 90 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `14/14`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `15/15`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
@@ -102,6 +102,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimal length subarray with sum $\ge$ target | **Dynamic Sliding Window** | $\mathcal{O}(N)$ | [`minSubArrayLen.java`](./minSubArrayLen.java) |
 | Minimum window containing all target characters | **Sliding Window + Character Frequency Match** | $\mathcal{O}(M + N)$ | [`minWindow.java`](./minWindow.java) |
 | Longest substring with $\le K$ character replacements | **Frequency Counter Sliding Window** | $\mathcal{O}(N)$ | [`characterReplacement.java`](./characterReplacement.java) |
+| Longest subarray of 1s flipping at most $K$ zeroes | **Zero-Budget Sliding Window** | $\mathcal{O}(N)$ | [`longestOnes.java`](./longestOnes.java) |
 | Permutation / anagram of string as substring | **Fixed Sliding Window + Match Array** | $\mathcal{O}(N)$ | [`checkInclusion.java`](./checkInclusion.java) |
 | Pair summing to target (indices required) | **Complement Hash Map Lookup** | $\mathcal{O}(N)$ | [`twoSum.java`](./twoSum.java) |
 | Continuous subarray sums or frequency matching | **Prefix Sum + HashMap** | $\mathcal{O}(N)$ | [`subArraySumK.java`](./subArraySumK.java) |
@@ -306,9 +307,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>3. 🪟 Sliding Window (5 Problems)</h3></summary>
+<summary><h3>3. 🪟 Sliding Window (6 Problems)</h3></summary>
 
 > **Pattern Essence:** Expand and contract dynamic windows to track contiguous substring/subarray properties in single passes.
+
+- [ ] **[Max Consecutive Ones III](./longestOnes.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Expand <code>right</code> and count zeroes inside the window. Whenever <code>zeroes &gt; k</code>, shrink from <code>left</code> until the zero count is back at most <code>k</code>, tracking the maximum window length.
+    </details>
 
 - [ ] **[Minimum Window Substring](./minWindow.java)** `🔴 Hard`
   - **Complexity:** $\mathcal{O}(M + N)$ time \| $\mathcal{O}(1)$ space

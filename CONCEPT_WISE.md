@@ -12,7 +12,7 @@ Each entry links to its standalone Java solution.
 | Array Basics & Linear Scans | 11 | `arrPr1`, `secLar`, `lestTwice`, `arrPr2`, `arrPr3`, `arrOp`, `lastOcc`, `lenSer1`, `rot`, `arrAdd`, `arrSub` |
 | Two Pointers & Pair/Triplet Scanning | 12 | `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
 | Binary Search | 11 | `singleNonDuplicate`, `splitArrayLargestSum`, `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
-| Sliding Window | 5 | `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
+| Sliding Window | 6 | `longestOnes`, `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 6 | `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 92 problems · 🟢 Easy 35 · 🟡 Medium 54 · 🔴 Hard 3
+**Total:** 93 problems · 🟢 Easy 35 · 🟡 Medium 55 · 🔴 Hard 3
 
 ---
 
@@ -92,6 +92,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`longestOnes.java`](./longestOnes.java) | 🟡 Medium | O(N) time \| O(1) space | Sliding window keeping `zeroes ≤ K`; shrink left when exceeded |
 | [`minWindow.java`](./minWindow.java) | 🔴 Hard | O(M + N) time \| O(1) space | Expand to cover target freq → contract left to minimize |
 | [`checkInclusion.java`](./checkInclusion.java) | 🟡 Medium | O(N₁ + N₂) time \| O(1) space | Fixed window of size \|s1\| + 26-char frequency match count |
 | [`characterReplacement.java`](./characterReplacement.java) | 🟡 Medium | O(N) time \| O(1) space | Window with `maxFreq`; shrink when `(len - maxFreq) > k` |
@@ -216,7 +217,7 @@ Each entry links to its standalone Java solution.
 | Array Basics & Linear Scans | 10 | 1 | — | 11 |
 | Two Pointers & Pair/Triplet | 4 | 7 | 1 | 12 |
 | Binary Search | 2 | 8 | 1 | 11 |
-| Sliding Window | — | 4 | 1 | 5 |
+| Sliding Window | — | 5 | 1 | 6 |
 | Prefix Sums & Hashing | 4 | 5 | — | 9 |
 | 2D Matrix & Grids | — | 8 | — | 8 |
 | Intervals & Sorting | 1 | 5 | — | 6 |
@@ -224,4 +225,4 @@ Each entry links to its standalone Java solution.
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **54** | **3** | **92** |
+| **Total** | **35** | **55** | **3** | **93** |
