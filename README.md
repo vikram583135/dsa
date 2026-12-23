@@ -3,10 +3,10 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-90+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-91+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-55-yellow?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard-3-red?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard-4-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
 **A structured, pattern-based repository of DSA implementations in Java with time/space complexities, intuitive walkthroughs, and an interactive study tracker.**
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 90 / 90 Problems Ready
+Progress: [████████████████████████████████████████] 91 / 91 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `15/15`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `16/16`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
@@ -103,6 +103,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimum window containing all target characters | **Sliding Window + Character Frequency Match** | $\mathcal{O}(M + N)$ | [`minWindow.java`](./minWindow.java) |
 | Longest substring with $\le K$ character replacements | **Frequency Counter Sliding Window** | $\mathcal{O}(N)$ | [`characterReplacement.java`](./characterReplacement.java) |
 | Longest subarray of 1s flipping at most $K$ zeroes | **Zero-Budget Sliding Window** | $\mathcal{O}(N)$ | [`longestOnes.java`](./longestOnes.java) |
+| Maximum value in every fixed-size sliding window | **Monotonic Decreasing Deque** | $\mathcal{O}(N)$ | [`maxSlidingWindow.java`](./maxSlidingWindow.java) |
 | Permutation / anagram of string as substring | **Fixed Sliding Window + Match Array** | $\mathcal{O}(N)$ | [`checkInclusion.java`](./checkInclusion.java) |
 | Pair summing to target (indices required) | **Complement Hash Map Lookup** | $\mathcal{O}(N)$ | [`twoSum.java`](./twoSum.java) |
 | Continuous subarray sums or frequency matching | **Prefix Sum + HashMap** | $\mathcal{O}(N)$ | [`subArraySumK.java`](./subArraySumK.java) |
@@ -307,9 +308,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>3. 🪟 Sliding Window (6 Problems)</h3></summary>
+<summary><h3>3. 🪟 Sliding Window (7 Problems)</h3></summary>
 
 > **Pattern Essence:** Expand and contract dynamic windows to track contiguous substring/subarray properties in single passes.
+
+- [ ] **[Sliding Window Maximum](./maxSlidingWindow.java)** `🔴 Hard`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(K)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Store indices in a monotonic decreasing <code>Deque</code>. Evict out-of-window indices from the front and pop smaller values from the back before pushing the current index; the front always holds the current window maximum.
+    </details>
 
 - [ ] **[Max Consecutive Ones III](./longestOnes.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
