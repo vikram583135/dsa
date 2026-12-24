@@ -13,7 +13,7 @@ Each entry links to its standalone Java solution.
 | Two Pointers & Pair/Triplet Scanning | 12 | `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
 | Binary Search | 11 | `singleNonDuplicate`, `splitArrayLargestSum`, `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 7 | `maxSlidingWindow`, `longestOnes`, `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
-| Prefix Sums, Hashing & Running Aggregates | 9 | `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
+| Prefix Sums, Hashing & Running Aggregates | 10 | `findMaxLength`, `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 6 | `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 94 problems · 🟢 Easy 35 · 🟡 Medium 55 · 🔴 Hard 4
+**Total:** 95 problems · 🟢 Easy 35 · 🟡 Medium 56 · 🔴 Hard 4
 
 ---
 
@@ -108,6 +108,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`findMaxLength.java`](./findMaxLength.java) | 🟡 Medium | O(N) time \| O(N) space | Prefix balance (`0 → −1`, `1 → +1`) + earliest-index map |
 | [`validAnagram.java`](./validAnagram.java) | 🟢 Easy | O(N) time \| O(1) space | 26-char frequency balance array (`+1` for `s`, `-1` for `t`) |
 | [`containsDuplicate.java`](./containsDuplicate.java) | 🟢 Easy | O(N) time \| O(N) space | `HashSet.add()` early duplicate detection |
 | [`topKFrequent.java`](./topKFrequent.java) | 🟡 Medium | O(N) time \| O(N) space | HashMap frequency counts + bucket sort `buckets[1..N]` |
@@ -219,11 +220,11 @@ Each entry links to its standalone Java solution.
 | Two Pointers & Pair/Triplet | 4 | 7 | 1 | 12 |
 | Binary Search | 2 | 8 | 1 | 11 |
 | Sliding Window | — | 5 | 2 | 7 |
-| Prefix Sums & Hashing | 4 | 5 | — | 9 |
+| Prefix Sums & Hashing | 4 | 6 | — | 10 |
 | 2D Matrix & Grids | — | 8 | — | 8 |
 | Intervals & Sorting | 1 | 5 | — | 6 |
 | Greedy & Kadane's | 3 | 15 | — | 18 |
 | Voting / Permutation Tricks | 1 | 1 | — | 2 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **55** | **4** | **94** |
+| **Total** | **35** | **56** | **4** | **95** |

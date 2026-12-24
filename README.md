@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-91+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-92+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-55-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-56-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-4-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 91 / 91 Problems Ready
+Progress: [████████████████████████████████████████] 92 / 92 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `16/16`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `17/17`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
@@ -107,6 +107,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Permutation / anagram of string as substring | **Fixed Sliding Window + Match Array** | $\mathcal{O}(N)$ | [`checkInclusion.java`](./checkInclusion.java) |
 | Pair summing to target (indices required) | **Complement Hash Map Lookup** | $\mathcal{O}(N)$ | [`twoSum.java`](./twoSum.java) |
 | Continuous subarray sums or frequency matching | **Prefix Sum + HashMap** | $\mathcal{O}(N)$ | [`subArraySumK.java`](./subArraySumK.java) |
+| Longest balanced subarray of equal 0s and 1s | **Prefix Balance + First-Index Map** | $\mathcal{O}(N)$ | [`findMaxLength.java`](./findMaxLength.java) |
 | Grouping anagrams / character frequencies | **Sorted String / Frequency Key** | $\mathcal{O}(N \cdot K \log K)$ | [`groupAnagrams.java`](./groupAnagrams.java) |
 | Checking if two strings are anagrams | **26-Char Frequency Balance** | $\mathcal{O}(N)$ | [`validAnagram.java`](./validAnagram.java) |
 | Top K most frequent elements | **HashMap + Frequency Bucket Sort** | $\mathcal{O}(N)$ | [`topKFrequent.java`](./topKFrequent.java) |
@@ -360,9 +361,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>4. ⚡ Prefix Sums & Hashing (9 Problems)</h3></summary>
+<summary><h3>4. ⚡ Prefix Sums & Hashing (10 Problems)</h3></summary>
 
 > **Pattern Essence:** Cumulative aggregations enable $\mathcal{O}(1)$ range queries and frequency-based subarray identification.
+
+- [ ] **[Contiguous Array](./findMaxLength.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Treat <code>0</code> as <code>-1</code> and maintain a running prefix balance. Store only the earliest index each balance appears in a <code>HashMap</code> (seeded with <code>0 → -1</code>); whenever a balance repeats, <code>i - firstIndex.get(balance)</code> is a balanced subarray length.
+    </details>
 
 - [ ] **[Valid Anagram](./validAnagram.java)** `🟢 Easy`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
