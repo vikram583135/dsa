@@ -3,10 +3,10 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-92+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-93+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-56-yellow?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard-4-red?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
 **A structured, pattern-based repository of DSA implementations in Java with time/space complexities, intuitive walkthroughs, and an interactive study tracker.**
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 92 / 92 Problems Ready
+Progress: [████████████████████████████████████████] 93 / 93 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `17/17`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `18/18`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
 
@@ -113,6 +113,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Top K most frequent elements | **HashMap + Frequency Bucket Sort** | $\mathcal{O}(N)$ | [`topKFrequent.java`](./topKFrequent.java) |
 | Unsorted elements where order is not required | **HashSet Lookup** | $\mathcal{O}(N)$ | [`longestConsecutive.java`](./longestConsecutive.java) |
 | Detecting duplicate elements in unsorted array | **HashSet Early Exit** | $\mathcal{O}(N)$ | [`containsDuplicate.java`](./containsDuplicate.java) |
+| Smallest missing positive integer in-place | **Cyclic Sort / Index Hashing** | $\mathcal{O}(N)$ | [`firstMissingPositive.java`](./firstMissingPositive.java) |
 | Grid manipulation without auxiliary storage | **In-Place Transposition** | $\mathcal{O}(N^2)$ | [`rotateMatrix.java`](./rotateMatrix.java) |
 | Zeroing rows/columns in-place | **First Row & Col As Markers** | $\mathcal{O}(M \times N)$ | [`setMatrixZeroes.java`](./setMatrixZeroes.java) |
 | Grid path combinations from top-left to bottom-right | **1D Rolling Array DP** | $\mathcal{O}(M \times N)$ | [`uniquePaths.java`](./uniquePaths.java) |
@@ -361,9 +362,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>4. ⚡ Prefix Sums & Hashing (10 Problems)</h3></summary>
+<summary><h3>4. ⚡ Prefix Sums & Hashing (11 Problems)</h3></summary>
 
 > **Pattern Essence:** Cumulative aggregations enable $\mathcal{O}(1)$ range queries and frequency-based subarray identification.
+
+- [ ] **[First Missing Positive](./firstMissingPositive.java)** `🔴 Hard`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Use cyclic sort to swap each value <code>v</code> in <code>[1, N]</code> into index <code>v - 1</code>. Then scan left to right; the first index where <code>nums[i] != i + 1</code> yields the answer (or <code>N + 1</code> if all match).
+    </details>
 
 - [ ] **[Contiguous Array](./findMaxLength.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space
