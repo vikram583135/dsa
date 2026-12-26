@@ -10,7 +10,7 @@ Each entry links to its standalone Java solution.
 | Concept | # Problems | Files |
 | :--- | :---: | :--- |
 | Array Basics & Linear Scans | 11 | `arrPr1`, `secLar`, `lestTwice`, `arrPr2`, `arrPr3`, `arrOp`, `lastOcc`, `lenSer1`, `rot`, `arrAdd`, `arrSub` |
-| Two Pointers & Pair/Triplet Scanning | 12 | `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
+| Two Pointers & Pair/Triplet Scanning | 13 | `findDuplicate`, `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
 | Binary Search | 11 | `singleNonDuplicate`, `splitArrayLargestSum`, `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 7 | `maxSlidingWindow`, `longestOnes`, `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 11 | `firstMissingPositive`, `findMaxLength`, `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 97 problems · 🟢 Easy 35 · 🟡 Medium 57 · 🔴 Hard 5
+**Total:** 98 problems · 🟢 Easy 35 · 🟡 Medium 58 · 🔴 Hard 5
 
 ---
 
@@ -51,6 +51,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`findDuplicate.java`](./findDuplicate.java) | 🟡 Medium | O(N) time \| O(1) space | Floyd's cycle detection (tortoise & hare) on index graph |
 | [`twoSumSorted.java`](./twoSumSorted.java) | 🟡 Medium | O(N) time \| O(1) space | Opposite-end two pointers on sorted array (1-based indices) |
 | [`moveZeroes.java`](./moveZeroes.java) | 🟢 Easy | O(N) time \| O(1) space | Read-write two pointers; swap non-zeros forward in-place |
 | [`validPalindrome.java`](./validPalindrome.java) | 🟢 Easy | O(N) time \| O(1) space | Inward two pointers; skip non-alphanumeric |
@@ -219,7 +220,7 @@ Each entry links to its standalone Java solution.
 | Category | Easy | Medium | Hard | Total |
 | :--- | :---: | :---: | :---: | :---: |
 | Array Basics & Linear Scans | 10 | 1 | — | 11 |
-| Two Pointers & Pair/Triplet | 4 | 7 | 1 | 12 |
+| Two Pointers & Pair/Triplet | 4 | 8 | 1 | 13 |
 | Binary Search | 2 | 8 | 1 | 11 |
 | Sliding Window | — | 5 | 2 | 7 |
 | Prefix Sums & Hashing | 4 | 6 | 1 | 11 |
@@ -229,4 +230,4 @@ Each entry links to its standalone Java solution.
 | Voting / Permutation Tricks | 1 | 2 | — | 3 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **57** | **5** | **97** |
+| **Total** | **35** | **58** | **5** | **98** |

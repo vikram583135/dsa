@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-94+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-95+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-57-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-58-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,11 +22,11 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 94 / 94 Problems Ready
+Progress: [████████████████████████████████████████] 95 / 95 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
-- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
+- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `24/24`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `18/18`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `24/24`
@@ -86,6 +86,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | :--- | :--- | :---: | :--- |
 | Sorted array with pairs/triplets | **Two Pointers** | $\mathcal{O}(N)$ or $\mathcal{O}(N^2)$ | [`threeSum.java`](./threeSum.java) |
 | Sorted array with pair summing to target | **Opposite-End Two Pointers** | $\mathcal{O}(N)$ | [`twoSumSorted.java`](./twoSumSorted.java) |
+| Find single duplicate in `[1, N-1]` without modifying array | **Floyd's Tortoise & Hare Cycle Detection** | $\mathcal{O}(N)$ | [`findDuplicate.java`](./findDuplicate.java) |
 | Partition / move zeroes in-place keeping order | **Read-Write Two Pointers** | $\mathcal{O}(N)$ | [`moveZeroes.java`](./moveZeroes.java) |
 | Palindrome verification ignoring non-alphanumeric | **Inward Two Pointers** | $\mathcal{O}(N)$ | [`validPalindrome.java`](./validPalindrome.java) |
 | Longest palindromic substring | **Expand Around Center Pointers** | $\mathcal{O}(N^2)$ | [`longestPalindrome.java`](./longestPalindrome.java) |
@@ -153,9 +154,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ## 🚀 Interactive Problem Catalog
 
 <details open>
-<summary><h3>1. 🎯 Two Pointers & Multi-Pointers (12 Problems)</h3></summary>
+<summary><h3>1. 🎯 Two Pointers & Multi-Pointers (13 Problems)</h3></summary>
 
 > **Pattern Essence:** Advance two or more indices towards each other or in lockstep to avoid quadratic brute-force loops.
+
+- [ ] **[Find the Duplicate Number](./findDuplicate.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Treat <code>i → nums[i]</code> as a linked list. A duplicate creates a cycle whose entrance is the repeated value. Find the meeting point with slow/fast pointers, then reset <code>slow = nums[0]</code> and advance both by one step until they meet.
+    </details>
 
 - [ ] **[Two Sum II - Input Array Is Sorted](./twoSumSorted.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
