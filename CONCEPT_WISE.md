@@ -17,11 +17,11 @@ Each entry links to its standalone Java solution.
 | 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 6 | `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
-| Voting, Permutation & Combinatorial Tricks | 2 | `majorityElement`, `nextPermutation` |
+| Voting, Permutation & Combinatorial Tricks | 3 | `majorityElement`, `majorityElement2`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 96 problems · 🟢 Easy 35 · 🟡 Medium 56 · 🔴 Hard 5
+**Total:** 97 problems · 🟢 Easy 35 · 🟡 Medium 57 · 🔴 Hard 5
 
 ---
 
@@ -186,6 +186,7 @@ Each entry links to its standalone Java solution.
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
 | [`majorityElement.java`](./majorityElement.java) | 🟢 Easy | O(N) time \| O(1) space | Boyer-Moore voting — cancel non-candidates |
+| [`majorityElement2.java`](./majorityElement2.java) | 🟡 Medium | O(N) time \| O(1) space | Extended Boyer-Moore (2 candidates) + verify pass (`> N/3`) |
 | [`nextPermutation.java`](./nextPermutation.java) | 🟡 Medium | O(N) time \| O(1) space | Find pivot → swap with next larger → reverse suffix |
 
 ---
@@ -225,7 +226,7 @@ Each entry links to its standalone Java solution.
 | 2D Matrix & Grids | — | 8 | — | 8 |
 | Intervals & Sorting | 1 | 5 | — | 6 |
 | Greedy & Kadane's | 3 | 15 | — | 18 |
-| Voting / Permutation Tricks | 1 | 1 | — | 2 |
+| Voting / Permutation Tricks | 1 | 2 | — | 3 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **56** | **5** | **96** |
+| **Total** | **35** | **57** | **5** | **97** |

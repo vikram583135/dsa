@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-93+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-94+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-56-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-57-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 93 / 93 Problems Ready
+Progress: [████████████████████████████████████████] 94 / 94 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `23/23`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `18/18`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `23/23`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `24/24`
 
 ---
 
@@ -145,6 +145,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Array jumping / reachability | **Greedy Max Reach** | $\mathcal{O}(N)$ | [`jumpGame.java`](./jumpGame.java) |
 | Minimum jumps to reach end of array | **Greedy BFS Window Jump** | $\mathcal{O}(N)$ | [`jumpGame2.java`](./jumpGame2.java) |
 | Circular route with fuel & cost | **Greedy Deficit Reset** | $\mathcal{O}(N)$ | [`gasStation.java`](./gasStation.java) |
+| Elements appearing more than $\lfloor N/3 \rfloor$ times | **Extended Boyer-Moore Voting** | $\mathcal{O}(N)$ | [`majorityElement2.java`](./majorityElement2.java) |
 | Elevation bars trapping liquid | **Dual Boundary Pointers** | $\mathcal{O}(N)$ | [`trappingRainWater.java`](./trappingRainWater.java) |
 
 ---
@@ -543,7 +544,7 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (20 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (21 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
 
@@ -659,6 +660,12 @@ Quick lookup guide for competitive programming and technical interviews:
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
   - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
     Maintain <code>candidate</code> and <code>count</code>. Increment when matching candidate, decrement when different. Majority element cancels all others.
+    </details>
+
+- [ ] **[Majority Element II (N/3 Voting)](./majorityElement2.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    At most two elements can appear more than <code>⌊N / 3⌋</code> times. Track two candidates and counts with triple cancellation in a first pass, then verify their actual counts in a second pass.
     </details>
 
 - [ ] **[Next Permutation](./nextPermutation.java)** `🟡 Medium`
