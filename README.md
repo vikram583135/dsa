@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-95+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-96+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-58-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-59-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,12 +22,12 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 95 / 95 Problems Ready
+Progress: [████████████████████████████████████████] 96 / 96 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `24/24`
-- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `18/18`
+- [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `19/19`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `24/24`
 
@@ -108,6 +108,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Permutation / anagram of string as substring | **Fixed Sliding Window + Match Array** | $\mathcal{O}(N)$ | [`checkInclusion.java`](./checkInclusion.java) |
 | Pair summing to target (indices required) | **Complement Hash Map Lookup** | $\mathcal{O}(N)$ | [`twoSum.java`](./twoSum.java) |
 | Continuous subarray sums or frequency matching | **Prefix Sum + HashMap** | $\mathcal{O}(N)$ | [`subArraySumK.java`](./subArraySumK.java) |
+| Count subarrays with sum divisible by $K$ | **Prefix Sum + Normalized Modulo Frequency** | $\mathcal{O}(N)$ | [`subarraySumDivByK.java`](./subarraySumDivByK.java) |
 | Longest balanced subarray of equal 0s and 1s | **Prefix Balance + First-Index Map** | $\mathcal{O}(N)$ | [`findMaxLength.java`](./findMaxLength.java) |
 | Grouping anagrams / character frequencies | **Sorted String / Frequency Key** | $\mathcal{O}(N \cdot K \log K)$ | [`groupAnagrams.java`](./groupAnagrams.java) |
 | Checking if two strings are anagrams | **26-Char Frequency Balance** | $\mathcal{O}(N)$ | [`validAnagram.java`](./validAnagram.java) |
@@ -370,9 +371,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>4. ⚡ Prefix Sums & Hashing (11 Problems)</h3></summary>
+<summary><h3>4. ⚡ Prefix Sums & Hashing (12 Problems)</h3></summary>
 
 > **Pattern Essence:** Cumulative aggregations enable $\mathcal{O}(1)$ range queries and frequency-based subarray identification.
+
+- [ ] **[Subarray Sums Divisible by K](./subarraySumDivByK.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(K)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Two prefixes with the same remainder modulo <code>K</code> define a subarray whose sum is divisible by <code>K</code>. Normalize negative remainders via <code>((sum % K) + K) % K</code> and count prior matches in a frequency array seeded with <code>freq[0] = 1</code>.
+    </details>
 
 - [ ] **[First Missing Positive](./firstMissingPositive.java)** `🔴 Hard`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space
