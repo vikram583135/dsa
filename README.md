@@ -3,10 +3,10 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-96+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-97+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-59-yellow?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard-6-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
 **A structured, pattern-based repository of DSA implementations in Java with time/space complexities, intuitive walkthroughs, and an interactive study tracker.**
@@ -22,11 +22,11 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 96 / 96 Problems Ready
+Progress: [████████████████████████████████████████] 97 / 97 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
-- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `24/24`
+- [ ] **Phase 2: Core Two-Pointers & Binary Search** — `25/25`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `19/19`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `24/24`
@@ -95,6 +95,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Minimum ship capacity for sequential D-day load | **Binary Search on Capacity Range** | $\mathcal{O}(N \log S)$ | [`shipWithinDays.java`](./shipWithinDays.java) |
 | Minimize largest subarray sum across K splits | **Binary Search + Greedy Partition** | $\mathcal{O}(N \log S)$ | [`splitArrayLargestSum.java`](./splitArrayLargestSum.java) |
 | Unique element in sorted array of pairs | **Even-Index Parity Binary Search** | $\mathcal{O}(\log N)$ | [`singleNonDuplicate.java`](./singleNonDuplicate.java) |
+| Median of two sorted arrays | **Partition Binary Search** | $\mathcal{O}(\log \min(M, N))$ | [`medianTwoSortedArrays.java`](./medianTwoSortedArrays.java) |
 | Integer square root | **Binary Search on the Answer** | $\mathcal{O}(\log N)$ | [`sqrtX.java`](./sqrtX.java) |
 | Insertion position in a sorted array | **Lower Bound Binary Search** | $\mathcal{O}(\log N)$ | [`searchInsert.java`](./searchInsert.java) |
 | Minimum element in rotated sorted array | **Pivot Boundary Binary Search** | $\mathcal{O}(\log N)$ | [`findMinRotated.java`](./findMinRotated.java) |
@@ -243,9 +244,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>2. 🔍 Binary Search (11 Problems)</h3></summary>
+<summary><h3>2. 🔍 Binary Search (12 Problems)</h3></summary>
 
 > **Pattern Essence:** Halve the search domain each iteration on sorted arrays, partitioned spaces, or monotonic answer ranges.
+
+- [ ] **[Median of Two Sorted Arrays](./medianTwoSortedArrays.java)** `🔴 Hard`
+  - **Complexity:** $\mathcal{O}(\log \min(M, N))$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Binary search the partition index <code>cut1</code> in the smaller array so the combined left half has <code>(M + N + 1) / 2</code> elements. A valid partition satisfies <code>left1 &le; right2</code> and <code>left2 &le; right1</code>; use <code>Integer.MIN_VALUE</code>/<code>MAX_VALUE</code> sentinels for empty sides.
+    </details>
 
 - [ ] **[Single Element in a Sorted Array](./singleNonDuplicate.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(\log N)$ time \| $\mathcal{O}(1)$ space

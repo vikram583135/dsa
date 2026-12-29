@@ -11,7 +11,7 @@ Each entry links to its standalone Java solution.
 | :--- | :---: | :--- |
 | Array Basics & Linear Scans | 11 | `arrPr1`, `secLar`, `lestTwice`, `arrPr2`, `arrPr3`, `arrOp`, `lastOcc`, `lenSer1`, `rot`, `arrAdd`, `arrSub` |
 | Two Pointers & Pair/Triplet Scanning | 13 | `findDuplicate`, `twoSumSorted`, `moveZeroes`, `validPalindrome`, `longestPalindrome`, `sort012`, `containerWithMostWater`, `threeSum`, `fourSum`, `trappingRainWater`, `diffPairs`, `diviSUmPairMain`, `triplet` |
-| Binary Search | 11 | `singleNonDuplicate`, `splitArrayLargestSum`, `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
+| Binary Search | 12 | `medianTwoSortedArrays`, `singleNonDuplicate`, `splitArrayLargestSum`, `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 7 | `maxSlidingWindow`, `longestOnes`, `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 12 | `subarraySumDivByK`, `firstMissingPositive`, `findMaxLength`, `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
@@ -21,7 +21,7 @@ Each entry links to its standalone Java solution.
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 99 problems · 🟢 Easy 35 · 🟡 Medium 59 · 🔴 Hard 5
+**Total:** 100 problems · 🟢 Easy 35 · 🟡 Medium 59 · 🔴 Hard 6
 
 ---
 
@@ -73,6 +73,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`medianTwoSortedArrays.java`](./medianTwoSortedArrays.java) | 🔴 Hard | O(log min(M,N)) time \| O(1) space | Binary search partition across the smaller sorted array |
 | [`singleNonDuplicate.java`](./singleNonDuplicate.java) | 🟡 Medium | O(log N) time \| O(1) space | Even-index parity binary search (`nums[mid] == nums[mid+1]`) |
 | [`splitArrayLargestSum.java`](./splitArrayLargestSum.java) | 🔴 Hard | O(N log S) time \| O(1) space | Binary search on max subarray sum `[max(a), sum(a)]` |
 | [`shipWithinDays.java`](./shipWithinDays.java) | 🟡 Medium | O(N log S) time \| O(1) space | Binary search on capacity `[max(w), sum(w)]` with greedy load check |
@@ -222,7 +223,7 @@ Each entry links to its standalone Java solution.
 | :--- | :---: | :---: | :---: | :---: |
 | Array Basics & Linear Scans | 10 | 1 | — | 11 |
 | Two Pointers & Pair/Triplet | 4 | 8 | 1 | 13 |
-| Binary Search | 2 | 8 | 1 | 11 |
+| Binary Search | 2 | 8 | 2 | 12 |
 | Sliding Window | — | 5 | 2 | 7 |
 | Prefix Sums & Hashing | 4 | 7 | 1 | 12 |
 | 2D Matrix & Grids | — | 8 | — | 8 |
@@ -231,4 +232,4 @@ Each entry links to its standalone Java solution.
 | Voting / Permutation Tricks | 1 | 2 | — | 3 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **59** | **5** | **99** |
+| **Total** | **35** | **59** | **6** | **100** |
