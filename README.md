@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-97+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-98+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-59-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-60-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-6-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,13 +22,13 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 97 / 97 Problems Ready
+Progress: [████████████████████████████████████████] 98 / 98 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `25/25`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `19/19`
-- [ ] **Phase 4: 2D Matrix & Intervals** — `14/14`
+- [ ] **Phase 4: 2D Matrix & Intervals** — `15/15`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `24/24`
 
 ---
@@ -124,6 +124,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Counting connected components in a 2D grid | **In-Place Grid DFS Flood Fill** | $\mathcal{O}(M \times N)$ | [`numIslands.java`](./numIslands.java) |
 | Largest connected component area in a 2D grid | **In-Place Grid DFS Area Count** | $\mathcal{O}(M \times N)$ | [`maxAreaOfIsland.java`](./maxAreaOfIsland.java) |
 | Multi-source level-order spread on a 2D grid | **Multi-Source Grid BFS** | $\mathcal{O}(M \times N)$ | [`rottingOranges.java`](./rottingOranges.java) |
+| Search in row- and column-sorted 2D matrix | **Staircase Elimination (Top-Right)** | $\mathcal{O}(M + N)$ | [`search2DMatrix2.java`](./search2DMatrix2.java) |
 | Overlapping time ranges, meetings, or segments | **Sorting by Start Time** | $\mathcal{O}(N \log N)$ | [`mergeIntervals.java`](./mergeIntervals.java) |
 | Insert interval into sorted non-overlapping list | **Linear Merge & Scan** | $\mathcal{O}(N)$ | [`insertInterval.java`](./insertInterval.java) |
 | Minimizing interval overlaps / scheduling | **Greedy Sort by End Time** | $\mathcal{O}(N \log N)$ | [`eraseOverlapIntervals.java`](./eraseOverlapIntervals.java) |
@@ -460,9 +461,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>5. 🔄 2D Matrix & Grids (8 Problems)</h3></summary>
+<summary><h3>5. 🔄 2D Matrix & Grids (9 Problems)</h3></summary>
 
 > **Pattern Essence:** Transform and traverse 2D arrays with constant space in-place manipulation.
+
+- [ ] **[Search a 2D Matrix II](./search2DMatrix2.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(M + N)$ time \| $\mathcal{O}(1)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Start at the top-right corner (<code>row = 0, col = N - 1</code>). If the current value is greater than <code>target</code>, move left (<code>col--</code>) to discard that column; if smaller, move down (<code>row++</code>) to discard that row.
+    </details>
 
 - [ ] **[Rotting Oranges](./rottingOranges.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(M \times N)$ time \| $\mathcal{O}(M \times N)$ space

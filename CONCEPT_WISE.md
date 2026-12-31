@@ -14,14 +14,14 @@ Each entry links to its standalone Java solution.
 | Binary Search | 12 | `medianTwoSortedArrays`, `singleNonDuplicate`, `splitArrayLargestSum`, `shipWithinDays`, `minEatingSpeed`, `sqrtX`, `searchInsert`, `searchRange`, `searchRotatedSortedArray`, `search2DMatrix`, `findPeakElement`, `findMinRotated` |
 | Sliding Window | 7 | `maxSlidingWindow`, `longestOnes`, `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 12 | `subarraySumDivByK`, `firstMissingPositive`, `findMaxLength`, `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
-| 2D Matrix & Grids | 8 | `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
+| 2D Matrix & Grids | 9 | `search2DMatrix2`, `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 6 | `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 3 | `majorityElement`, `majorityElement2`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 100 problems · 🟢 Easy 35 · 🟡 Medium 59 · 🔴 Hard 6
+**Total:** 101 problems · 🟢 Easy 35 · 🟡 Medium 60 · 🔴 Hard 6
 
 ---
 
@@ -131,6 +131,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`search2DMatrix2.java`](./search2DMatrix2.java) | 🟡 Medium | O(M+N) time \| O(1) space | Staircase elimination starting from top-right corner |
 | [`rottingOranges.java`](./rottingOranges.java) | 🟡 Medium | O(M×N) time \| O(M×N) space | Multi-source BFS tracking fresh count per minute |
 | [`numIslands.java`](./numIslands.java) | 🟡 Medium | O(M×N) time \| O(M×N) stack | In-place DFS flood fill sinking `'1'` → `'0'` |
 | [`maxAreaOfIsland.java`](./maxAreaOfIsland.java) | 🟡 Medium | O(M×N) time \| O(M×N) stack | In-place DFS flood fill returning `1 + sum(neighbors)` |
@@ -226,10 +227,10 @@ Each entry links to its standalone Java solution.
 | Binary Search | 2 | 8 | 2 | 12 |
 | Sliding Window | — | 5 | 2 | 7 |
 | Prefix Sums & Hashing | 4 | 7 | 1 | 12 |
-| 2D Matrix & Grids | — | 8 | — | 8 |
+| 2D Matrix & Grids | — | 9 | — | 9 |
 | Intervals & Sorting | 1 | 5 | — | 6 |
 | Greedy & Kadane's | 3 | 15 | — | 18 |
 | Voting / Permutation Tricks | 1 | 2 | — | 3 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **59** | **6** | **100** |
+| **Total** | **35** | **60** | **6** | **101** |
