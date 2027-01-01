@@ -3,10 +3,10 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-98+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-99+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-60-yellow?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard-6-red?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard-7-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
 **A structured, pattern-based repository of DSA implementations in Java with time/space complexities, intuitive walkthroughs, and an interactive study tracker.**
@@ -22,14 +22,14 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 98 / 98 Problems Ready
+Progress: [████████████████████████████████████████] 99 / 99 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `25/25`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `19/19`
 - [ ] **Phase 4: 2D Matrix & Intervals** — `15/15`
-- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `24/24`
+- [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `25/25`
 
 ---
 
@@ -149,6 +149,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Array jumping / reachability | **Greedy Max Reach** | $\mathcal{O}(N)$ | [`jumpGame.java`](./jumpGame.java) |
 | Minimum jumps to reach end of array | **Greedy BFS Window Jump** | $\mathcal{O}(N)$ | [`jumpGame2.java`](./jumpGame2.java) |
 | Circular route with fuel & cost | **Greedy Deficit Reset** | $\mathcal{O}(N)$ | [`gasStation.java`](./gasStation.java) |
+| Neighbor-relative minimum allocation (two-sided constraint) | **Two-Pass Greedy** | $\mathcal{O}(N)$ | [`candy.java`](./candy.java) |
 | Elements appearing more than $\lfloor N/3 \rfloor$ times | **Extended Boyer-Moore Voting** | $\mathcal{O}(N)$ | [`majorityElement2.java`](./majorityElement2.java) |
 | Elevation bars trapping liquid | **Dual Boundary Pointers** | $\mathcal{O}(N)$ | [`trappingRainWater.java`](./trappingRainWater.java) |
 
@@ -572,9 +573,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (21 Problems)</h3></summary>
+<summary><h3>7. 💡 Greedy, Dynamic Programming & Permutations (22 Problems)</h3></summary>
 
 > **Pattern Essence:** Local optimal choices lead to global solutions with minimal space overhead.
+
+- [ ] **[Candy](./candy.java)** `🔴 Hard`
+  - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(N)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Start every child with <code>1</code> candy. Do a left-to-right pass to enforce <code>ratings[i] &gt; ratings[i - 1]</code>, then a right-to-left pass taking <code>max(candies[i], candies[i + 1] + 1)</code> whenever <code>ratings[i] &gt; ratings[i + 1]</code>.
+    </details>
 
 - [ ] **[Minimum Cost Climbing Stairs](./minCostClimbingStairs.java)** `🟢 Easy`
   - **Complexity:** $\mathcal{O}(N)$ time \| $\mathcal{O}(1)$ space

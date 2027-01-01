@@ -16,12 +16,12 @@ Each entry links to its standalone Java solution.
 | Prefix Sums, Hashing & Running Aggregates | 12 | `subarraySumDivByK`, `firstMissingPositive`, `findMaxLength`, `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 9 | `search2DMatrix2`, `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
 | Intervals & Sorting | 6 | `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
-| Greedy & Kadane's-Style | 18 | `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
+| Greedy & Kadane's-Style | 19 | `candy`, `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 3 | `majorityElement`, `majorityElement2`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 101 problems · 🟢 Easy 35 · 🟡 Medium 60 · 🔴 Hard 6
+**Total:** 102 problems · 🟢 Easy 35 · 🟡 Medium 60 · 🔴 Hard 7
 
 ---
 
@@ -164,6 +164,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`candy.java`](./candy.java) | 🔴 Hard | O(N) time \| O(N) space | Two-pass greedy enforcing left then right neighbor constraints |
 | [`minCostClimbingStairs.java`](./minCostClimbingStairs.java) | 🟢 Easy | O(N) time \| O(1) space | Minimum cost to reach each step from the preceding two |
 | [`climbStairs.java`](./climbStairs.java) | 🟢 Easy | O(N) time \| O(1) space | Fibonacci 1D DP: `curr = prev1 + prev2` |
 | [`numDecodings.java`](./numDecodings.java) | 🟡 Medium | O(N) time \| O(1) space | 1D DP: 1-digit (1–9) + 2-digit (10–26) transitions |
@@ -229,8 +230,8 @@ Each entry links to its standalone Java solution.
 | Prefix Sums & Hashing | 4 | 7 | 1 | 12 |
 | 2D Matrix & Grids | — | 9 | — | 9 |
 | Intervals & Sorting | 1 | 5 | — | 6 |
-| Greedy & Kadane's | 3 | 15 | — | 18 |
+| Greedy & Kadane's | 3 | 15 | 1 | 19 |
 | Voting / Permutation Tricks | 1 | 2 | — | 3 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **60** | **6** | **101** |
+| **Total** | **35** | **60** | **7** | **102** |
