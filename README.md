@@ -3,9 +3,9 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java)
-![Total Problems](https://img.shields.io/badge/Problems_Solved-99+-blue?style=for-the-badge)
+![Total Problems](https://img.shields.io/badge/Problems_Solved-100+-blue?style=for-the-badge)
 ![Easy](https://img.shields.io/badge/Easy-32-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-60-yellow?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-61-yellow?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-7-red?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -22,13 +22,13 @@
 Use the interactive checkboxes below to track your preparation journey. *(You can tick/untick these directly on GitHub!)*
 
 ```text
-Progress: [████████████████████████████████████████] 99 / 99 Problems Ready
+Progress: [████████████████████████████████████████] 100 / 100 Problems Ready
 ```
 
 - [ ] **Phase 1: Basic Mastery** (Math, Patterns, Basic Arrays) — `17/17`
 - [ ] **Phase 2: Core Two-Pointers & Binary Search** — `25/25`
 - [ ] **Phase 3: Prefix Sums, HashMaps & Sliding Window** — `19/19`
-- [ ] **Phase 4: 2D Matrix & Intervals** — `15/15`
+- [ ] **Phase 4: 2D Matrix & Intervals** — `16/16`
 - [ ] **Phase 5: Greedy, Permutations & Hard Challenges** — `25/25`
 
 ---
@@ -131,6 +131,7 @@ Quick lookup guide for competitive programming and technical interviews:
 | Peak concurrent meetings / minimum rooms | **Chronological Two-Pointer Sweep** | $\mathcal{O}(N \log N)$ | [`minMeetingRooms.java`](./minMeetingRooms.java) |
 | Check if any two intervals overlap | **Sort by Start + Adjacent Check** | $\mathcal{O}(N \log N)$ | [`canAttendMeetings.java`](./canAttendMeetings.java) |
 | Minimum points/arrows to pierce all intervals | **Greedy Sort by End (Touching Counts)** | $\mathcal{O}(N \log N)$ | [`findMinArrowShots.java`](./findMinArrowShots.java) |
+| Range capacity check across overlapping trips | **Difference Array Sweep** | $\mathcal{O}(N + M)$ | [`carPooling.java`](./carPooling.java) |
 | Best time to buy & sell stock (single pass) | **Greedy Running Minimum** | $\mathcal{O}(N)$ | [`maxProfit.java`](./maxProfit.java) |
 | Largest/smallest subarray sum on linear sequence | **Kadane's Greedy Scan** | $\mathcal{O}(N)$ | [`maxSubArray.java`](./maxSubArray.java) |
 | Maximum product of contiguous subarray | **Modified Kadane's (Max/Min Swap)** | $\mathcal{O}(N)$ | [`maxProductSubArray.java`](./maxProductSubArray.java) |
@@ -527,9 +528,15 @@ Quick lookup guide for competitive programming and technical interviews:
 ---
 
 <details open>
-<summary><h3>6. ⏱️ Intervals & Sorting (6 Problems)</h3></summary>
+<summary><h3>6. ⏱️ Intervals & Sorting (7 Problems)</h3></summary>
 
 > **Pattern Essence:** Order intervals chronologically to resolve overlap conflicts in linear sweeps.
+
+- [ ] **[Car Pooling](./carPooling.java)** `🟡 Medium`
+  - **Complexity:** $\mathcal{O}(N + M)$ time \| $\mathcal{O}(M)$ space
+  - <details><summary>💡 <b>Quick Hint & Intuition</b></summary>
+    Use a difference array over stops: add <code>passengers</code> at <code>from</code> and subtract at <code>to</code>. Running a prefix sum checks the exact occupancy at each stop (handling drop-offs before pickups) and returns <code>false</code> if it ever exceeds <code>capacity</code>.
+    </details>
 
 - [ ] **[Minimum Number of Arrows to Burst Balloons](./findMinArrowShots.java)** `🟡 Medium`
   - **Complexity:** $\mathcal{O}(N \log N)$ time \| $\mathcal{O}(1)$ space

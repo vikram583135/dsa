@@ -15,13 +15,13 @@ Each entry links to its standalone Java solution.
 | Sliding Window | 7 | `maxSlidingWindow`, `longestOnes`, `minWindow`, `longestSubstringWithoutRepeating`, `minSubArrayLen`, `characterReplacement`, `checkInclusion` |
 | Prefix Sums, Hashing & Running Aggregates | 12 | `subarraySumDivByK`, `firstMissingPositive`, `findMaxLength`, `validAnagram`, `containsDuplicate`, `topKFrequent`, `twoSum`, `groupAnagrams`, `subArraySumK`, `longestConsecutive`, `productExceptSelf`, `sumArrExpSelf` |
 | 2D Matrix & Grids | 9 | `search2DMatrix2`, `rottingOranges`, `numIslands`, `maxAreaOfIsland`, `minPathSum`, `setMatrixZeroes`, `rotateMatrix`, `spiralMatrix`, `uniquePaths` |
-| Intervals & Sorting | 6 | `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
+| Intervals & Sorting | 7 | `carPooling`, `findMinArrowShots`, `canAttendMeetings`, `minMeetingRooms`, `mergeIntervals`, `insertInterval`, `eraseOverlapIntervals` |
 | Greedy & Kadane's-Style | 19 | `candy`, `minCostClimbingStairs`, `climbStairs`, `numDecodings`, `coinChange`, `coinChange2`, `canPartition`, `lengthOfLIS`, `longestCommonSubsequence`, `editDistance`, `wordBreak`, `gasStation`, `houseRobber`, `houseRobber2`, `jumpGame`, `jumpGame2`, `maxProductSubArray`, `maxSubArray`, `maxProfit` |
 | Voting, Permutation & Combinatorial Tricks | 3 | `majorityElement`, `majorityElement2`, `nextPermutation` |
 | Math & Number Theory | 3 | `isprime`, `armStrNum`, `ncr` |
 | Pattern Printing & Geometry | 6 | `dimPat`, `contCharPat`, `charPat`, `priNum`, `rigAnFib`, `arrBuilding` |
 
-**Total:** 102 problems · 🟢 Easy 35 · 🟡 Medium 60 · 🔴 Hard 7
+**Total:** 103 problems · 🟢 Easy 35 · 🟡 Medium 61 · 🔴 Hard 7
 
 ---
 
@@ -149,6 +149,7 @@ Each entry links to its standalone Java solution.
 
 | File | Difficulty | Complexity | Essence |
 | :--- | :---: | :--- | :--- |
+| [`carPooling.java`](./carPooling.java) | 🟡 Medium | O(N+M) time \| O(M) space | Difference array sweep checking prefix occupancy vs capacity |
 | [`findMinArrowShots.java`](./findMinArrowShots.java) | 🟡 Medium | O(N log N) time \| O(1) space | Sort by end (`Integer.compare`); new arrow when `start > arrowPos` |
 | [`canAttendMeetings.java`](./canAttendMeetings.java) | 🟢 Easy | O(N log N) time \| O(1) space | Sort by start time; check adjacent pairs for overlap |
 | [`minMeetingRooms.java`](./minMeetingRooms.java) | 🟡 Medium | O(N log N) time \| O(N) space | Sort `starts[]` & `ends[]`; two-pointer sweep for peak overlap |
@@ -229,9 +230,9 @@ Each entry links to its standalone Java solution.
 | Sliding Window | — | 5 | 2 | 7 |
 | Prefix Sums & Hashing | 4 | 7 | 1 | 12 |
 | 2D Matrix & Grids | — | 9 | — | 9 |
-| Intervals & Sorting | 1 | 5 | — | 6 |
+| Intervals & Sorting | 1 | 6 | — | 7 |
 | Greedy & Kadane's | 3 | 15 | 1 | 19 |
 | Voting / Permutation Tricks | 1 | 2 | — | 3 |
 | Math & Number Theory | 3 | — | — | 3 |
 | Pattern Printing & Geometry | 6 | — | — | 6 |
-| **Total** | **35** | **60** | **7** | **102** |
+| **Total** | **35** | **61** | **7** | **103** |
